@@ -87,7 +87,7 @@ footer{margin-top:18px;font-size:13px;font-weight:600}
   <p class="intro">Cricket updates from Dubai.</p>
   <a class="join" href="https://t.me/+Hi7usMJZMQw1MGU9">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3l-3.2 15.1c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.2 13.1 1.3 11.6c-1.1-.3-1.1-1.1.2-1.6L20.6 2.6c.9-.3 1.7.2 1.3 1.7z"/></svg>
-    JOIN TELEGRAM CHANNEL
+    JOIN ON TELEGRAM
   </a>
   <footer>© 2026 Vasu Cricket Expert</footer>
 </main>
@@ -95,7 +95,8 @@ footer{margin-top:18px;font-size:13px;font-weight:600}
 <script>
 // Hold the jump to Telegram briefly so the pixel's click event can finish sending
 document.querySelector('.join').addEventListener('click', function (e) {
-  // Sent from here, so do not also add a Subscribe rule in Meta (it would count twice)
+  // Subscribe is sent from here. This pixel also has a Meta rule for the text "Join Telegram Channel";
+  // the button says "Join on Telegram" so that rule does not fire too and count the join twice
   if (window.fbq) fbq('track', 'Subscribe');
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
